@@ -1,16 +1,16 @@
 ## Install Node 24 using NVM (Recommended)
 
-### ✅ STEP 1 — Install NVM using Homebrew
+### ✅ STEP-1: Install NVM using Homebrew
 ```
 brew install nvm
 ```
 
-### ✅ STEP 2 — Create NVM directory
+### ✅ STEP-2: Create NVM directory
 ```
 mkdir ~/.nvm
 ```
 
-### ✅ STEP 3 — Add NVM to your shell (ZSH)
+### ✅ STEP-3: Add NVM to your shell (ZSH)
 Run this to automatically add NVM to .zshrc
 ```
 echo 'export NVM_DIR="$HOME/.nvm"' >> ~/.zshrc
@@ -21,12 +21,12 @@ Reload terminal settings:
 source ~/.zshrc
 ```
 
-### ✅ STEP 4 — Install Node.js 24
+### ✅ STEP-4: Install Node.js 24
 ```
 nvm install 24
 ```
 
-### ✅ STEP 5 — Use Node.js 24
+### ✅ STEP-5: Use Node.js 24
 ```
 nvm use 24
 ```
@@ -35,7 +35,7 @@ nvm use 24
 nvm alias default 24
 ```
 
-### ✅ STEP 6 — Check versions
+### ✅ STEP-6: Check versions
 ```
 node -v  OR nvm current
 npm -v
