@@ -1,3 +1,11 @@
+## Which Method Should You Use?
+
+| Method                 | Use When                                         |
+| ---------------------- | ------------------------------------------------ |
+| **Homebrew**           | You want simple installation + automatic updates |
+| **Official Installer** | You want “click-to-install”, no terminal         |
+| **NVM**                | You need multiple Node versions for projects     |
+
 ## Install Node 24 using NVM (Recommended)
 
 ### ✅ STEP-1: Install NVM using Homebrew
