@@ -54,6 +54,16 @@ v24.11.1
 11.6.2
 ```
 
+## List all installed Node versions
+```
+nvm ls
+```
+Output:
+```
+->     v24.11.1
+default -> 24 (-> v24.11.1)
+```
+
 ## Which Node?
 ```
 % which node
